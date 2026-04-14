@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1098919857727",
+    "project_id": "baatein-3de94",
+    "storage_bucket": "baatein-3de94.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1098919857727:android:b33b5257331e0e1778b28a",
+        "android_client_info": {
+          "package_name": "com.midnightcoder.chattingapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCo0z6Fr5rmr_6vT6UiKJegj9KN9Lse1Zg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
